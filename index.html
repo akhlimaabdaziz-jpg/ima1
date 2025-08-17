@@ -6,6 +6,11 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
     body {
       background: #ffe6f0;
       font-family: 'Press Start 2P', cursive;
@@ -13,13 +18,24 @@
       overflow: hidden;
       border: 12px solid #ff1a75;
       outline: 6px solid #000;
-      margin: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Big ASCII Heart */
+    .big-heart {
+      font-size: 20px;
+      line-height: 1.2;
+      color: #ff1a75;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px #000;
     }
 
     /* Stickman */
     .stickman {
       position: relative;
-      margin-top: 40px;
     }
     .stickman img {
       width: 250px;
@@ -109,6 +125,20 @@
   </style>
 </head>
 <body>
+  <!-- Big Heart -->
+  <div class="big-heart">
+    ❤️❤️❤️   ❤️❤️❤️<br>
+    ❤️❤️❤️❤️❤️❤️❤️<br>
+    ❤️❤️❤️❤️❤️❤️❤️❤️<br>
+    ❤️❤️❤️❤️❤️❤️❤️<br>
+    ❤️❤️❤️❤️❤️❤️<br>
+    ❤️❤️❤️❤️❤️<br>
+    ❤️❤️❤️❤️<br>
+    ❤️❤️❤️<br>
+    ❤️❤️<br>
+    ❤️
+  </div>
+
   <!-- Stickman -->
   <div class="stickman">
     <img src="stickman.png" alt="Stickman">
@@ -178,3 +208,4 @@
   </script>
 </body>
 </html>
+
